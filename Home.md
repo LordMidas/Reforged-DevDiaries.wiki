@@ -4,4 +4,10 @@ Welcome to Dev Diaries for the Battle Brothers: Reforged mod.
 | -- | -- | -- |
 | - | [[Announcement]] | 05-Sep-2024 |
 | 1 | [Combat Mechanics](devdiary-1-combat-mechanics) | 05-Sep-2024 |
-
+| 2 | [Tooltips Improvements](devdiary-2-tooltips-improvements) | 06-Sep-2024 |
+| 3 | [Dynamic Perk Trees](devdiary-3-dynamic-perk-trees) | 06-Sep-2024 |
+| 4 | [Weapons Design](devdiary-4-weapons-design) | 07-Sep-2024 |
+| 5 | [Enemy Design](devdiary-5-enemy-design) | 08-Sep-2024 |
+| 6 | [Faction Expansion: Brigands](devdiary-6-brigands-faction-expansion) | 08-Sep-2024 |
+| 7 | [Faction Expansion: Ancient Dead](devdiary-7-ancient-dead-faction-expansion) | 09-Sep-2024 |
+| 8 | [Faction Expansion: Nobles](devdiary-8-nobles-faction-expansion) | 09-Sep-2024 |
