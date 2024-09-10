@@ -11,3 +11,5 @@ Welcome to Dev Diaries for the Battle Brothers: Reforged mod.
 | 6 | [Faction Expansion: Brigands](devdiary-6-brigands-faction-expansion) | 08-Sep-2024 |
 | 7 | [Faction Expansion: Ancient Dead](devdiary-7-ancient-dead-faction-expansion) | 09-Sep-2024 |
 | 8 | [Faction Expansion: Nobles](devdiary-8-nobles-faction-expansion) | 09-Sep-2024 |
+| 9 | [New Equipment](devdiary-9-new-equipment) | 10-Sep-2024 |
+| 10 | [Other Changes](devdiary-10-other-changes) | 10-Sep-2024 |
