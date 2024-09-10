@@ -1,4 +1,4 @@
-**Dev Diary #8 - 10-Sep-2024**\
+**Dev Diary #9 - 10-Sep-2024**\
 _LordMidas_
 
 * [Weapons](#weapons)
