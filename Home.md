@@ -13,3 +13,5 @@ Welcome to Dev Diaries for the Battle Brothers: Reforged mod.
 | 8 | [Faction Expansion: Nobles](devdiary-8-nobles-faction-expansion) | 09-Sep-2024 |
 | 9 | [New Equipment](devdiary-9-new-equipment) | 10-Sep-2024 |
 | 10 | [Other Changes](devdiary-10-other-changes) | 10-Sep-2024 |
+| 11 | [Frameworks](devdiary-11-frameworks) | 11-Sep-2024 |
+| 12 | [Future Plans](devdiary-12-future-plans) | 11-Sep-2024 |
