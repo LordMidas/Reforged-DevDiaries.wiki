@@ -2,6 +2,7 @@
 _LordMidas_
 
 * [Introduction](#introduction)
+* [Dependencies Instead of Bundle](#dependencies-instead-of-bundle)
 * [Modular Vanilla](#modular-vanilla)
 * [Dynamic Perks Framework](#dynamic-perks-framework)
 * [Dynamic Spawns Framework](#dynamic-spawns-framework)
@@ -14,6 +15,14 @@ _LordMidas_
 During the development of Reforged a key consideration was to write the code from the ground up in a way to maximize compatibility with other mods. Therefore, for certain features we decided to create standalone frameworks which we are publishing separately to be used by the entire Battle Brothers modding community. The code of these frameworks has also been written with maximum compatibility and flexibility in mind.
 
 Reforged makes extensive use of each of these frameworks, but we hope that other modders will also find them useful for their own projects. As these are open source projects, the community is also welcome to contribute to them.
+
+## Dependencies Instead of Bundle
+We have decided to keep these frameworks as separate mods and therefore they must be downloaded separately as dependencies of Reforged. This is because:
+- They are not a part of Reforged, but rather frameworks for the entire community to use. So we don't want to set a precedent that they are somehow part of the Reforged package.
+- There may be other mods, independent of Reforged, who may want to use these frameworks.
+- Keeping them separate allows us to maintain and update each framework separately.
+
+While we understand that this requires Reforged players to download several dependencies before they can start playing, this is a worthwhile compromise for the benefits it brings. Once downloaded, the MSU update notification system will notify users of any individual updates to frameworks so it shouldn't be a tedious process.
 
 ## Modular Vanilla
 This is an ambitious project that will probably remain in development for a long time. The goal of this project is to rewrite large swathes of vanilla code to make it more modular so that modders can modify individual aspects of vanilla without having to overwrite large monolithic functions. The importance of this for enhancing moddability while also greatly increasing the scope for inter-mod compatibility cannot be overstated.
