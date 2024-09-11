@@ -1,4 +1,4 @@
-**Dev Diary #10 - 11-Sep-2024**\
+**Dev Diary #11 - 11-Sep-2024**\
 _LordMidas_
 
 * [Introduction](#introduction)
